@@ -49,7 +49,7 @@ html{scroll-padding-top:80px}
 .show{position:relative;max-width:1080px;margin:0 auto;aspect-ratio:3/2;overflow:hidden;background:var(--stone)}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
 .slide.on{opacity:1}
-.slide img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% var(--y,50%)}
+.slide img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:var(--x,50%) var(--y,50%)}
 .slide.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1vw,16px)}
 .slide.solo{display:none}
 .dots{display:flex;justify-content:center;min-height:44px;margin-top:10px}
@@ -60,7 +60,7 @@ html{scroll-padding-top:80px}
 @media(max-width:700px){
 .hero{padding:0}
 .show{aspect-ratio:auto;height:min(128vw,66vh);height:min(128vw,66svh)}
-.slide.pair{display:none}.slide.solo{display:block}
+.slide.pair,.slide.wide{display:none}.slide.solo{display:block}
 .dots{margin-top:2px}
 }
 .intro{padding:44px 24px 104px;text-align:center}
